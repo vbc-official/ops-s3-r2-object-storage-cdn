@@ -1,0 +1,17 @@
+{
+  "name": "ops-s3-r2-object-storage-cdn",
+  "displayName": "Thiết lập lưu trữ đối tượng S3 / Cloudflare R2 kèm Signed URL và CDN",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-s3-r2-object-storage-cdn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết lập lưu trữ đối tượng S3 / Cloudflare R2 kèm Signed URL và CDN - Chuyển đổi lưu trữ tệp tin | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-s3-r2-object-storage-cdn cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-s3-r2-object-storage-cdn"
+  ]
+}
